@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you refer to this work, please cite it as below."
+title: "WISDOM: Deciding whether an AI system really got better: evaluation protocol, metrics and decision rules"
+authors:
+  - name: "AI Lab (ailab-kr)"
+    website: "https://github.com/ailab-kr"
+version: "2026.12.31"
+date-released: "2026-12-31"
+url: "https://github.com/ailab-kr/wisdom-overview"
+license: CC-BY-4.0
+keywords:
+  - "evaluation"
+  - "reproducibility"
+  - "preregistration"
+  - "AI reliability"
